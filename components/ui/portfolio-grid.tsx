@@ -25,7 +25,7 @@ export function PortfolioGrid({ items }: { items: readonly PortfolioItem[] }) {
                   alt={item.alt}
                   width={item.width}
                   height={item.height}
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  sizes="(min-width: 1024px) 384px, (min-width: 640px) 46vw, calc(100vw - 48px)"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
               </div>
@@ -36,7 +36,7 @@ export function PortfolioGrid({ items }: { items: readonly PortfolioItem[] }) {
                 {item.title}
               </span>
               <span className="mt-1 block text-sm leading-relaxed text-muted">
-                {item.detail} · {item.location}
+                {item.detail}
               </span>
             </figcaption>
           </figure>

@@ -5,7 +5,7 @@ import { PlannerSection } from "@/components/sections/planner-section";
 import { FeaturedWork } from "@/components/sections/featured-work";
 import { Process } from "@/components/sections/process";
 import { Team } from "@/components/sections/team";
-import { Testimonials } from "@/components/sections/testimonials";
+import { ConceptStrip } from "@/components/sections/concept-strip";
 import { CtaBand } from "@/components/sections/cta-band";
 import { Footer } from "@/components/sections/footer";
 import { Services } from "@/components/sections/services";
@@ -29,7 +29,7 @@ export default function HomePage() {
         <Process />
         <Team />
         <Services />
-        <Testimonials />
+        <ConceptStrip />
         <CtaBand />
       </main>
       <Footer />

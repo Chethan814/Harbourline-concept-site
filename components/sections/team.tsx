@@ -12,6 +12,7 @@ export function Team() {
         <h2 id="team-heading" data-reveal className="heading-section max-w-3xl text-ink">
           Four people who notice the candle height
         </h2>
+        <p className="caption mt-5">Sample names, stock portraits.</p>
 
         <div className="mt-16 grid grid-cols-1 gap-x-8 gap-y-14 sm:grid-cols-2 md:mt-20 lg:grid-cols-4">
           {TEAM.map((member, i) => (

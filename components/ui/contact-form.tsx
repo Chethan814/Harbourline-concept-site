@@ -65,8 +65,8 @@ export function ContactForm() {
           Thank you, {state.name}.
         </h2>
         <p className="mt-4 max-w-md text-[0.9375rem] leading-relaxed text-ink/80">
-          Your note is with Claire. She’ll write back herself within two
-          working days, usually sooner.
+          The form works. This is a concept site, so your note wasn’t saved or
+          sent to anyone. On a real build it would land in the client’s inbox.
         </p>
       </div>
     );
@@ -98,7 +98,7 @@ export function ContactForm() {
           required
           autoComplete="name"
           placeholder="Your full name"
-          className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-sm text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
+          className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-base text-ink sm:text-sm placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
         />
       </div>
 
@@ -115,9 +115,11 @@ export function ContactForm() {
             name="email"
             type="email"
             required
+            pattern="[^\s@]+@[^\s@]+\.[^\s@]+"
+            title="Use a full email address, like you@example.com"
             autoComplete="email"
             placeholder="you@example.com"
-            className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-sm text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
+            className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-base text-ink sm:text-sm placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
           />
         </div>
 
@@ -135,7 +137,7 @@ export function ContactForm() {
             id="inquiry-date"
             name="eventDate"
             type="date"
-            className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-sm text-ink focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
+            className="mt-2 w-full border border-ink/20 bg-paper px-4 py-3 text-base text-ink sm:text-sm focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
           />
         </div>
       </div>
@@ -155,14 +157,14 @@ export function ContactForm() {
           defaultValue={prefillMessage}
           key={prefillMessage ? "prefilled" : "empty"}
           placeholder="Tell us about your occasion, estimated guest count, and ideas."
-          className="mt-2 w-full resize-y border border-ink/20 bg-paper px-4 py-3 text-sm text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
+          className="mt-2 w-full resize-y border border-ink/20 bg-paper px-4 py-3 text-base text-ink sm:text-sm placeholder:text-muted/70 focus:border-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-accent"
         />
       </div>
 
       {state.status === "error" && (
         <p
           role="alert"
-          className="border border-accent/40 bg-accent/5 px-4 py-3 text-sm text-ink"
+          className="border border-accent/40 bg-accent/5 px-4 py-3 text-base text-ink sm:text-sm"
         >
           {state.message}
         </p>
@@ -175,6 +177,10 @@ export function ContactForm() {
       >
         {isPending ? "Sending..." : "Send it to Claire"}
       </button>
+      <p className="text-sm leading-relaxed text-muted">
+        This is a concept site. The form works, but nothing you type is saved
+        or sent.
+      </p>
     </form>
   );
 }

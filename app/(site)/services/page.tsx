@@ -8,7 +8,7 @@ import { Footer } from "@/components/sections/footer";
 import { MotionObserver } from "@/components/ui/motion-observer";
 
 export const metadata: Metadata = {
-  title: "Services — Harbourline",
+  title: "Services",
   description:
     "Full-service planning and production for weddings, corporate gatherings, galas, and milestone dinners.",
 };

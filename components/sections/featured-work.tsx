@@ -11,9 +11,9 @@ export function FeaturedWork() {
       <div className="container-site">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <h2 id="work-heading" data-reveal className="heading-section max-w-3xl text-ink">
-            Rooms we still think about
+            Evenings we’d love to plan
           </h2>
-          <p className="caption shrink-0">Tap any photo to see it larger.</p>
+          <p className="caption shrink-0">Sample events. Tap any photo to see it larger.</p>
         </div>
 
         <div className="mt-16 md:mt-20">

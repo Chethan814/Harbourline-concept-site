@@ -19,12 +19,7 @@ export function Story() {
             sizes="(min-width: 768px) 40vw, calc(100vw - 48px)"
             className="aspect-[4/5] h-auto w-full object-cover"
           />
-          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <span className="caption">{STORY.caption}</span>
-            <span className="text-xs text-muted tabular-nums">
-              {STORY.captionDate}
-            </span>
-          </figcaption>
+          <figcaption className="caption mt-3">{STORY.caption}</figcaption>
         </figure>
 
         <div className="md:col-span-6 md:col-start-7 md:self-center">
@@ -40,15 +35,6 @@ export function Story() {
               <p key={sentence}>{sentence}</p>
             ))}
           </div>
-
-          <figure className="mt-10 max-w-lg border-l border-ink/25 pl-6">
-            <blockquote className="font-heading text-xl leading-relaxed text-ink">
-              {STORY.quote}
-            </blockquote>
-            <figcaption className="mt-3 text-sm text-muted">
-              {STORY.attribution}
-            </figcaption>
-          </figure>
         </div>
       </div>
     </section>

@@ -64,7 +64,8 @@ export function EventPlanner({ events, vibes }: EventPlannerProps) {
                       alt={option.alt}
                       width={450}
                       height={338}
-                      sizes="(min-width: 1024px) 15vw, 45vw"
+                      quality={65}
+                      sizes="(min-width: 1024px) 150px, (min-width: 640px) 22vw, 42vw"
                       className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     />
                     <div
@@ -184,7 +185,8 @@ export function EventPlanner({ events, vibes }: EventPlannerProps) {
               alt={previewImage.alt}
               width={900}
               height={675}
-              sizes="(min-width: 1024px) 38vw, 100vw"
+              quality={65}
+              sizes="(min-width: 1024px) 460px, calc(100vw - 48px)"
               className="page-enter h-full w-full object-cover"
             />
           </div>

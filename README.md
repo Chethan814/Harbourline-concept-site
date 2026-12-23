@@ -1,37 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Harbourline Events (concept site)
 
-## Getting Started
+An invented event-planning brand, built by OrbitFlow (orbitflow.agency) to show
+what a coded build does for a brochure site. It is not client work.
 
-First, run the development server:
+Next.js 15, React 19, Tailwind CSS 4. No UI kit, animation library or third-party scripts.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Run it
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+    pnpm install
+    pnpm dev        # http://localhost:3000
+    pnpm build && pnpm start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Go live on Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. vercel.com/new, then import `Chethan814/Harbourline-concept-site`.
+2. Keep every default and press Deploy. There are no environment variables.
+3. Later pushes to `main` deploy on their own.
 
-## Learn More
+## Rules for this site
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Harbourline-concept-site
+- No reviews, client names or results. The brand is invented, so they would be too.
+- The concept note stays in the footer and in the "What's real here" section.
+- The contact form is a working demo. It does not store, log or send anything.
+- Phones never download the hero video.
+- Fonts are in `app/fonts` (Fraunces and Inter, both SIL Open Font License). `scripts/inline-fonts.sh` rebuilds the inlined subsets.

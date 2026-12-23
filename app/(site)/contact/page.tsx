@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/sections/header";
-import { Testimonials } from "@/components/sections/testimonials";
 import { Footer } from "@/components/sections/footer";
 import { ContactForm } from "@/components/ui/contact-form";
 import { MotionObserver } from "@/components/ui/motion-observer";
 import { SITE } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Contact — Harbourline",
+  title: "Contact",
   description:
     "Tell Harbourline about your upcoming wedding, gala, corporate gathering, or private dinner.",
 };
@@ -50,14 +49,14 @@ export default function ContactPage() {
               <figure>
                 <Image
                   src="/images/studio-map.webp"
-                  alt="Static map showing Harbourline studio location at 240 Mercer Wharf near the Halifax waterfront"
+                  alt="Illustrated map of a harbour-front street with the studio marked"
                   width={900}
                   height={675}
                   sizes="(min-width: 1024px) 40vw, 100vw"
                   className="aspect-[4/3] h-auto w-full object-cover"
                 />
                 <figcaption className="caption mt-3">
-                  240 Mercer Wharf, Suite 4B — Halifax Waterfront
+                  A sample studio address on the Halifax waterfront
                 </figcaption>
               </figure>
 
@@ -82,13 +81,8 @@ export default function ContactPage() {
                     <dt className="text-sm text-muted">
                       Email
                     </dt>
-                    <dd className="mt-1.5">
-                      <a
-                        href={`mailto:${SITE.email}`}
-                        className="text-ink underline decoration-ink/30 underline-offset-4 transition-colors hover:text-accent"
-                      >
-                        {SITE.email}
-                      </a>
+                    <dd className="mt-1.5 text-ink">
+                      {SITE.email}
                     </dd>
                   </div>
                   <div>
@@ -111,7 +105,6 @@ export default function ContactPage() {
           </div>
         </section>
 
-        <Testimonials />
       </main>
       <Footer />
       <MotionObserver />

@@ -40,7 +40,7 @@ export function MobileMenu({
         aria-expanded={open}
         aria-controls="mobile-navigation"
         aria-label={open ? "Close navigation menu" : "Open navigation menu"}
-        className={`inline-flex h-10 w-10 items-center justify-center border transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+        className={`inline-flex h-11 w-11 items-center justify-center border transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
           light
             ? "border-paper/40 text-paper hover:bg-paper/10"
             : "border-ink/15 text-ink hover:bg-sand/40"

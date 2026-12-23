@@ -73,7 +73,7 @@ export function PortfolioDialog({ items }: PortfolioLightboxProps) {
               type="button"
               onClick={close}
               aria-label="Close lightbox"
-              className="absolute top-4 right-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-ink/75 text-paper transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
+              className="absolute top-4 right-4 z-10 inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink/75 text-paper transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -101,7 +101,7 @@ export function PortfolioDialog({ items }: PortfolioLightboxProps) {
             <div className="flex flex-col items-start justify-between gap-4 p-6 sm:flex-row sm:items-center sm:px-8">
               <div>
                 <p className="caption">
-                  {active.category} · {active.location} · {active.guests}
+                  {active.category} · {active.setting}
                 </p>
                 <h3 className="mt-1 font-heading text-2xl font-normal tracking-tight text-ink">
                   {active.title}
@@ -116,8 +116,8 @@ export function PortfolioDialog({ items }: PortfolioLightboxProps) {
                 <button
                   type="button"
                   onClick={prev}
-                  aria-label="Previous event"
-                  className="inline-flex h-10 w-10 items-center justify-center border border-ink/20 text-ink transition-colors hover:border-ink hover:bg-sand/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  aria-label="Previous photo"
+                  className="inline-flex h-11 w-11 items-center justify-center border border-ink/20 text-ink transition-colors hover:border-ink hover:bg-sand/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   <svg
                     viewBox="0 0 24 24"
@@ -133,8 +133,8 @@ export function PortfolioDialog({ items }: PortfolioLightboxProps) {
                 <button
                   type="button"
                   onClick={next}
-                  aria-label="Next event"
-                  className="inline-flex h-10 w-10 items-center justify-center border border-ink/20 text-ink transition-colors hover:border-ink hover:bg-sand/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  aria-label="Next photo"
+                  className="inline-flex h-11 w-11 items-center justify-center border border-ink/20 text-ink transition-colors hover:border-ink hover:bg-sand/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   <svg
                     viewBox="0 0 24 24"

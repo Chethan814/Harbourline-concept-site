@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { HeroVideo } from "@/components/ui/hero-video";
-import { HERO } from "@/lib/site-data";
+import { HERO, type HeadlineLine } from "@/lib/site-data";
 
 export function Hero() {
-  const words = [...HERO.headlineWords, ...HERO.headlineEmphasis];
+  const lines: readonly HeadlineLine[] = HERO.headlineLines;
 
   return (
     <section
@@ -20,7 +20,7 @@ export function Hero() {
         fetchPriority="high"
         quality={65}
         sizes="100vw"
-        className="absolute inset-0 h-full w-full object-cover object-center"
+        className="absolute inset-0 h-full w-full object-cover object-[36%_50%] md:object-center"
       />
       <HeroVideo
         webm={HERO.video.webm}
@@ -37,38 +37,38 @@ export function Hero() {
         <div className="max-w-4xl">
           <h1
             id="hero-heading"
-            className="font-heading text-[2.75rem] leading-[1.02] font-normal tracking-[-0.025em] text-paper sm:text-6xl lg:text-[5.25rem]"
+            className="hero-fade font-heading text-[2.75rem] leading-[1.02] font-normal tracking-[-0.025em] text-paper sm:text-6xl sm:text-balance lg:text-[5.25rem]"
           >
-            {words.map((word, index) => {
-              const emphasis = index >= HERO.headlineWords.length;
-              return (
-                <span
-                  key={`${word}-${index}`}
-                  className="hero-word mr-[0.22em]"
-                  style={{ animationDelay: `${80 + index * 55}ms` }}
-                >
-                  {emphasis ? <em className="text-sand">{word}</em> : word}
-                </span>
-              );
-            })}
+            {lines.map((line, index) => (
+              <span
+                key={index}
+                className="block whitespace-nowrap sm:inline sm:whitespace-normal"
+              >
+                {line.text}
+                {line.text && line.emphasis ? " " : null}
+                {line.emphasis && (
+                  <em className="text-sand">{line.emphasis}</em>
+                )}{" "}
+              </span>
+            ))}
           </h1>
 
           <p
             className="hero-fade mt-8 max-w-xl text-base leading-relaxed text-paper/85 md:text-lg"
-            style={{ animationDelay: "600ms" }}
+            style={{ animationDelay: "300ms" }}
           >
             {HERO.subtitle}
           </p>
           <p
             className="hero-fade mt-3 font-heading text-lg italic text-paper"
-            style={{ animationDelay: "650ms" }}
+            style={{ animationDelay: "350ms" }}
           >
             {HERO.signature}
           </p>
 
           <div
             className="hero-fade mt-10 flex flex-wrap items-center gap-x-8 gap-y-4"
-            style={{ animationDelay: "750ms" }}
+            style={{ animationDelay: "420ms" }}
           >
             <Link
               href={HERO.primaryCta.href}

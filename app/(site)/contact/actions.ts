@@ -12,7 +12,6 @@ export async function submitInquiry(
 ): Promise<InquiryState> {
   const name = String(formData.get("name") ?? "").trim();
   const email = String(formData.get("email") ?? "").trim();
-  const eventDate = String(formData.get("eventDate") ?? "").trim();
   const message = String(formData.get("message") ?? "").trim();
 
   if (!name || !email || !message) {
@@ -29,14 +28,8 @@ export async function submitInquiry(
     };
   }
 
-  console.log("[Harbourline inquiry]", {
-    name,
-    email,
-    eventDate: eventDate || "Not specified",
-    message,
-    submittedAt: new Date().toISOString(),
-  });
-
+  // Concept site: nothing is stored, logged or emailed. On a client build, the
+  // enquiry goes to their inbox or CRM from here.
   return {
     status: "success",
     name,
